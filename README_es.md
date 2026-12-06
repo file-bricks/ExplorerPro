@@ -722,7 +722,7 @@ ExplorerPro forma parte de la familia de software de código abierto **open-bric
 | [DevCenter](https://github.com/dev-bricks/DevCenter) | `dev-bricks` | Banco de trabajo de utilidades para desarrolladores y convertidores | Da formato y convierte archivos para inspeccionarlos rápidamente |
 | [MethodenAnalyser](https://github.com/dev-bricks/MethodenAnalyser) | `dev-bricks` | Análisis estático de código y motor de métricas | Inspecciona la complejidad de las bases de código encontradas en ExplorerPro |
 | [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) | `dev-bricks` | Cola de tareas de escritorio y automatizador | Integración de agentes de escritorio y automatización de flujos de trabajo |
-| [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | `ellmos-ai` | Pasarela y enrutamiento del Model Context Protocol | Integración de pasarela MCP para herramientas de IA |
+| [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | `ellmos-ai` | Pasarela y enrutamiento del Model Context Protocol | Integración de pasarela MCP para herramientas de IA |
 | [open-bricks](https://github.com/open-bricks) | `open-bricks` | Repositorio paraguas y catálogo | Portal central para todas las herramientas de código abierto |
 
 ### Aviso legal [§ 521 BGB, liberalidad] y SLA de respuesta ante incidentes de seguridad
