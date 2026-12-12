@@ -121,7 +121,7 @@ def test_sibling_ecosystem_and_urls():
         "doc-bricks/FormularErstellen",
         "dev-bricks/CodeBox",
         "dev-bricks/automizer-for-claude-desktop",
-        "ellmos-ai/ellmos-controlcenter-mcp",
+        "open201miles/controlcenter-mcp",
         "open-bricks",
     ]
 

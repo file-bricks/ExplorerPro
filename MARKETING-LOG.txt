@@ -133,7 +133,7 @@ INV-SLA-10: 48-Hour Security Response & 5-Day Triage SLA
 - file-bricks/WinStorePackager: Automated toolchain for Microsoft Store MSIX packaging.
 - doc-bricks/DokuZen & FormularErstellen: Complementary document management & PDF form tooling.
 - dev-bricks/CodeBox: Full-fledged multi-language developer IDE companion.
-- ellmos-ai/ellmos-controlcenter-mcp: Model Context Protocol bridge for AI tool orchestration.
+- open201miles/controlcenter-mcp: Model Context Protocol bridge for AI tool orchestration.
 - open-bricks: Central umbrella portal linking all local-first open-source utilities.
 - Microsoft Store: Verified production listing under package identity Geiger.ExplorerPro (9P0X52WSHZ3Q).
 ================================================================================
